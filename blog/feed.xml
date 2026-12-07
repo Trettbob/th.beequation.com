@@ -5,7 +5,27 @@
     <link>https://th.beequation.com/blog/</link>
     <description>ข่าว ไอเดียคณิตศาสตร์ และคู่มือใหม่จาก Beequation</description>
     <language>th</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 10 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://th.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ปริศนาคณิตศาสตร์สำหรับเด็กที่ทำงานเสร็จเร็ว: บัตร 6 ใบพร้อมเฉลย</title>
+      <link>https://th.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <description>บัตรปริศนาบวกและคูณ 6 ใบสำหรับกิจกรรมหลังทำงานเสร็จ เลือกตามความพร้อม พร้อมเฉลยแยก คำใบ้ งานต่อยอด และวิธีคัดลอกขึ้นกระดาน</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://th.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>ฝึกคิดเลขในใจให้คล่องขึ้น: วิธีคิดและโจทย์พร้อมเฉลย</title>
+      <link>https://th.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <description>ฝึกคิดเลขในใจด้วยการแยกจำนวนและปัดให้กลมแล้วชดเชย มีตัวอย่างทีละขั้น โจทย์ 5 ข้อพร้อมเฉลย และปริศนาตัวเลข เริ่มจากความถูกต้องก่อนจับเวลา</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://th.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
